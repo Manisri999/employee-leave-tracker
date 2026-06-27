@@ -1,0 +1,12 @@
+[
+  {
+    "emp_id": "E1",
+    "name": "Alice",
+    "leave_balance": 13
+  },
+  {
+    "emp_id": "101",
+    "name": "Manisri",
+    "leave_balance": 17
+  }
+]
